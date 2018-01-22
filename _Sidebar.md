@@ -1,1 +1,0 @@
-u serius m8 dis is sidebar?
